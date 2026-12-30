@@ -1,2 +1,2 @@
-Flask==3.0.3
+Flask
 gunicon==22.0.0
